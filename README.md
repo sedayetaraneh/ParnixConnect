@@ -1,1 +1,1 @@
-# ParnixConnect
+# parnixconnect
